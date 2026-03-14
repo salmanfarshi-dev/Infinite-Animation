@@ -4,8 +4,8 @@
     box-sizing: border-box;
 }
 body{
-    background: linear-gradient(to bottom right, rgb(42, 42, 187),rgb(24, 24, 104)),
-    linear-gradient(to top left,rgb(128, 0, 255), rgb(179, 102, 255));
+    background: linear-gradient(to bottom right, rgb(11, 11, 91),rgb(2, 2, 45)),
+    linear-gradient(to top left,rgb(34, 3, 64), rgb(57, 30, 85));
 }
 .image-gallary{
     display: flex;
@@ -16,7 +16,7 @@ body{
 }
 .slider{
     display: flex;
-    gap: 30px;
+    gap: 25px;
     width: max-content;
     animation: slider 30s linear infinite;
 }
@@ -39,7 +39,7 @@ body{
     transform:scale(1.1);
 }
 .slider:hover{
-  animation-play-state: paused;
+  animation-play-state:paused;
 }
 @keyframes slider{
     0%{
@@ -48,4 +48,21 @@ body{
     100%{
         transform: translateX(0%);
     }
+}
+
+
+
+
+
+@media (min-width:320px) and (max-width:575.99px){
+.image{
+    width: 200px;
+    height: 200px;
+}
+}
+@media (min-width:576px) and (max-width: 767.99){
+.image{
+    width: 210px;
+    height: 200px;
+}
 }
